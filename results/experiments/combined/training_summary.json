@@ -1,0 +1,30 @@
+{
+    "model_name": "combined",
+    "run_type": "full",
+    "epochs_completed": 40,
+    "best_epoch": 37,
+    "best_validation_macro_f1": 0.5489468739323146,
+    "best_epoch_metrics": {
+        "epoch": 37,
+        "learning_rate": 3.422702443389899e-05,
+        "train_loss": 0.940924779854518,
+        "train_accuracy": 0.6147992891967011,
+        "train_macro_precision": 0.5652395444259138,
+        "train_macro_recall": 0.6456057191833019,
+        "train_macro_f1": 0.5840992233851688,
+        "train_weighted_f1": 0.6130956490977335,
+        "train_num_samples": 21947,
+        "validation_loss": 1.098612966010843,
+        "validation_accuracy": 0.593949334791325,
+        "validation_macro_precision": 0.5353215920221576,
+        "validation_macro_recall": 0.5790810950407123,
+        "validation_macro_f1": 0.5489468739323146,
+        "validation_weighted_f1": 0.5910016037834428,
+        "validation_num_samples": 5487,
+        "epoch_seconds": 34.083260699990205
+    },
+    "checkpoint_sha256": "9c8320acd469e19602e9f9680a53e03f7eefdeab759af2ce6dd714128f34bc8a",
+    "total_training_seconds": 1298.37428670004,
+    "peak_gpu_memory_mib": 130.30517578125,
+    "test_dataset_used": false
+}

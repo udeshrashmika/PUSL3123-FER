@@ -1,0 +1,118 @@
+{
+    "model_name": "augmentation",
+    "selected_epoch": 31,
+    "selection_metric": "validation_macro_f1",
+    "selection_metric_value": 0.5798151756879916,
+    "class_names": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+    ],
+    "trainable_parameters": 877287,
+    "partition": "test",
+    "num_samples": 7178,
+    "correct_predictions": 4498,
+    "incorrect_predictions": 2680,
+    "metrics": {
+        "loss": 1.006802772196501,
+        "accuracy": 0.6266369462245751,
+        "macro_precision": 0.6090229278612673,
+        "macro_recall": 0.5681303477506203,
+        "macro_f1": 0.5801024113858652,
+        "weighted_f1": 0.6225707253521792
+    },
+    "validation_metrics": {
+        "loss": 1.0133408526373144,
+        "accuracy": 0.6269363951157281,
+        "macro_precision": 0.6163065527056847,
+        "macro_recall": 0.5656530809446014,
+        "macro_f1": 0.5798151756879916,
+        "weighted_f1": 0.6210413022808411
+    },
+    "full_test": {
+        "num_samples": 7178,
+        "correct_predictions": 4498,
+        "incorrect_predictions": 2680,
+        "class_counts": {
+            "angry": 958,
+            "disgust": 111,
+            "fear": 1024,
+            "happy": 1774,
+            "neutral": 1233,
+            "sad": 1247,
+            "surprise": 831
+        },
+        "metrics": {
+            "loss": 1.006802772196501,
+            "accuracy": 0.6266369462245751,
+            "macro_precision": 0.6090229278612673,
+            "macro_recall": 0.5681303477506203,
+            "macro_f1": 0.5801024113858652,
+            "weighted_f1": 0.6225707253521792
+        }
+    },
+    "exact_nonoverlap_test": {
+        "num_samples": 6622,
+        "correct_predictions": 4073,
+        "incorrect_predictions": 2549,
+        "class_counts": {
+            "angry": 893,
+            "disgust": 80,
+            "fear": 934,
+            "happy": 1717,
+            "neutral": 1189,
+            "sad": 1207,
+            "surprise": 602
+        },
+        "metrics": {
+            "loss": 1.0379353372383784,
+            "accuracy": 0.6150709755360918,
+            "macro_precision": 0.5766467018687772,
+            "macro_recall": 0.5460634609581999,
+            "macro_f1": 0.5546386872144167,
+            "weighted_f1": 0.6103333132331683
+        },
+        "internal_duplicate_pixel_groups": 51,
+        "internal_surplus_duplicate_images": 52
+    },
+    "overlap_audit": {
+        "test_images": 7178,
+        "development_test_path_overlap": 0,
+        "test_images_with_development_file_overlap": 556,
+        "test_images_with_development_pixel_overlap": 556,
+        "test_images_with_training_pixel_overlap": 435,
+        "test_images_with_validation_pixel_overlap": 121,
+        "test_duplicate_pixel_groups": 81,
+        "test_surplus_duplicate_images": 86,
+        "test_images_excluded": 0
+    },
+    "test_inventory_sha256": "f51dc2ca9eb3b0a09e6a0e05ec1bb56b723a9dacf2b2ddd46aa0a166b5635af9",
+    "checkpoint_sha256": "e73b50cb2d60cd00c1fa1b4ddea94624f6239e92cb8e7e8166a6f3ac942e7e18",
+    "selection_record_sha256": "163418ead43b61619de47c2021841de018ee35d2fa2ec0e17d682d3256beb5c1",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "device": "cuda",
+    "torch_version": "2.14.1+cu130",
+    "test_dataset_used": true,
+    "test_predictions_generated": 7178,
+    "test_evaluation_completed": true,
+    "model_retrained": false,
+    "model_parameters_changed": false,
+    "model_selection_changed": false,
+    "statistical_significance_established": false,
+    "limitations": [
+        "Original test data overlaps development content.",
+        "The full original test results include those overlaps.",
+        "The secondary subset excludes exact development pixel matches.",
+        "Internal test duplicates are retained and reported.",
+        "Near-duplicate and identity-level independence is not established.",
+        "The test partition was used in an earlier separate project."
+    ]
+}

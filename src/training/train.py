@@ -339,6 +339,24 @@ def run_training(
         "test_dataset_used": False,
     }
 
+    if experiment.reference_model is not None:
+
+        metadata["reference_model"] = experiment.reference_model
+
+    if experiment.train_transform_config_factory is not None:
+
+        metadata["training_augmentation"] = (
+            experiment.train_transform_config_factory()
+        )
+
+    if experiment.training_criterion_config_factory is not None:
+
+        metadata["class_weighting"] = (
+            experiment.training_criterion_config_factory(
+                original_train_dataset
+            )
+        )
+
     if results_dir.exists() or checkpoint_dir.exists():
 
         raise FileExistsError(

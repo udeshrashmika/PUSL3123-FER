@@ -1,0 +1,30 @@
+{
+    "model_name": "augmentation",
+    "run_type": "full",
+    "epochs_completed": 40,
+    "best_epoch": 31,
+    "best_validation_macro_f1": 0.5798151756879916,
+    "best_epoch_metrics": {
+        "epoch": 31,
+        "learning_rate": 0.00015498214331265893,
+        "train_loss": 0.8857000868222803,
+        "train_accuracy": 0.6668337358181072,
+        "train_macro_precision": 0.6406709122976751,
+        "train_macro_recall": 0.5978626077169132,
+        "train_macro_f1": 0.6099997915000875,
+        "train_weighted_f1": 0.6622367255118838,
+        "train_num_samples": 21947,
+        "validation_loss": 1.0133408526373144,
+        "validation_accuracy": 0.6269363951157281,
+        "validation_macro_precision": 0.6163065527056847,
+        "validation_macro_recall": 0.5656530809446014,
+        "validation_macro_f1": 0.5798151756879916,
+        "validation_weighted_f1": 0.6210413022808411,
+        "validation_num_samples": 5487,
+        "epoch_seconds": 31.26601090002805
+    },
+    "checkpoint_sha256": "e73b50cb2d60cd00c1fa1b4ddea94624f6239e92cb8e7e8166a6f3ac942e7e18",
+    "total_training_seconds": 1306.3029921000125,
+    "peak_gpu_memory_mib": 130.3046875,
+    "test_dataset_used": false
+}
