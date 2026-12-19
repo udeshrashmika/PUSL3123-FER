@@ -1,0 +1,40 @@
+# Python virtual environments
+/.venv/
+/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Original datasets
+/data/
+
+# Generated model checkpoints
+/checkpoints/
+*.pth
+*.pt
+
+# Generated dataset manifests
+/results/splits/train_manifest.csv
+/results/splits/validation_manifest.csv
+/results/splits/split_manifest.csv
+
+# Local configuration and secrets
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary and operating system files
+*.tmp
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+
+# Local archives
+*.zip
