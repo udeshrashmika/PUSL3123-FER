@@ -1,0 +1,29 @@
+{
+    "models_verified": [
+        "baseline",
+        "deeper",
+        "dropout"
+    ],
+    "epochs_per_model": 40,
+    "total_completed_epochs": 120,
+    "training_samples": 21947,
+    "validation_samples": 5487,
+    "selection_metric": "validation_macro_f1",
+    "current_highest_macro_f1_model": "deeper",
+    "current_highest_macro_f1": 0.48440375357551757,
+    "current_highest_accuracy_model": "deeper",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "checkpoint_sha256": {
+        "baseline": "54fc54f08d0665e2fc9275d99332c3d1a6ae61ef72c721a7cbaa432ba22f210a",
+        "deeper": "bdd81d676cdfb22ad4fe79d485e06325af6b6fc2121f95b4cd1f4dda42220876",
+        "dropout": "faacc0bb48bcff449c060bdb7bfaf7f74ec15922627c8e68d7a88657ebc8c0be"
+    },
+    "final_model_selected": false,
+    "statistical_significance_established": false,
+    "model_inference_performed": false,
+    "test_dataset_used": false
+}
