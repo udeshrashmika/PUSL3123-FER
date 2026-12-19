@@ -1,0 +1,28 @@
+{
+    "random_seed": 42,
+    "validation_ratio": 0.2,
+    "stratified": true,
+    "eligible_development_images": 27434,
+    "training_images": 21947,
+    "validation_images": 5487,
+    "image_path_overlap": 0,
+    "pixel_hash_overlap": 0,
+    "file_hash_overlap": 0,
+    "candidate_manifest_sha256": "b0eac2a17e740163434144ddec7561c6deb3a820840911be70551997ea8c6fa5",
+    "manifest_directory": "data/_splits",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "class_mapping": {
+        "angry": 0,
+        "disgust": 1,
+        "fear": 2,
+        "happy": 3,
+        "neutral": 4,
+        "sad": 5,
+        "surprise": 6
+    },
+    "test_dataset_used": false
+}
