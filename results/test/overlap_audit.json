@@ -1,0 +1,11 @@
+{
+    "test_images": 7178,
+    "development_test_path_overlap": 0,
+    "test_images_with_development_file_overlap": 556,
+    "test_images_with_development_pixel_overlap": 556,
+    "test_images_with_training_pixel_overlap": 435,
+    "test_images_with_validation_pixel_overlap": 121,
+    "test_duplicate_pixel_groups": 81,
+    "test_surplus_duplicate_images": 86,
+    "test_images_excluded": 0
+}
