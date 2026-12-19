@@ -5,6 +5,7 @@ from typing import Callable
 
 from src.models.baseline_cnn import build_baseline_model
 from src.models.deeper_cnn import build_deeper_model
+from src.models.dropout_cnn import build_dropout_model
 
 
 @dataclass(frozen=True)
@@ -22,6 +23,12 @@ class Experiment:
 
 
 EXPERIMENTS = {
+
+    "dropout": Experiment(
+        name="dropout",
+        description="Baseline CNN with 50 percent classifier dropout",
+        model_builder=build_dropout_model,
+    ),
 
     "deeper": Experiment(
         name="deeper",
