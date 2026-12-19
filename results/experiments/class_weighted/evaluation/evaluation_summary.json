@@ -1,0 +1,32 @@
+{
+    "model_name": "class_weighted",
+    "run_type": "full",
+    "partition": "validation",
+    "selected_epoch": 12,
+    "num_samples": 5487,
+    "class_names": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+    ],
+    "metrics": {
+        "loss": 1.477480668241217,
+        "accuracy": 0.519774011299435,
+        "macro_precision": 0.4775801450822775,
+        "macro_recall": 0.4809572697702972,
+        "macro_f1": 0.4783704650078254,
+        "weighted_f1": 0.5237362967342168
+    },
+    "trainable_parameters": 877287,
+    "checkpoint_sha256": "ce5ab21b84aa07255ea9ddaa1dddf29a74d0700c7ac4c04522f2f76aac4575fe",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "test_dataset_used": false
+}
