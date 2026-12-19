@@ -1,0 +1,35 @@
+{
+    "models_verified": [
+        "baseline",
+        "deeper",
+        "dropout",
+        "augmentation",
+        "class_weighted",
+        "combined"
+    ],
+    "epochs_per_model": 40,
+    "total_completed_epochs": 240,
+    "training_samples": 21947,
+    "validation_samples": 5487,
+    "selection_metric": "validation_macro_f1",
+    "current_highest_macro_f1_model": "augmentation",
+    "current_highest_macro_f1": 0.5798151756879916,
+    "current_highest_accuracy_model": "augmentation",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "checkpoint_sha256": {
+        "baseline": "54fc54f08d0665e2fc9275d99332c3d1a6ae61ef72c721a7cbaa432ba22f210a",
+        "deeper": "bdd81d676cdfb22ad4fe79d485e06325af6b6fc2121f95b4cd1f4dda42220876",
+        "dropout": "faacc0bb48bcff449c060bdb7bfaf7f74ec15922627c8e68d7a88657ebc8c0be",
+        "augmentation": "e73b50cb2d60cd00c1fa1b4ddea94624f6239e92cb8e7e8166a6f3ac942e7e18",
+        "class_weighted": "ce5ab21b84aa07255ea9ddaa1dddf29a74d0700c7ac4c04522f2f76aac4575fe",
+        "combined": "9c8320acd469e19602e9f9680a53e03f7eefdeab759af2ce6dd714128f34bc8a"
+    },
+    "final_model_selected": false,
+    "statistical_significance_established": false,
+    "model_inference_performed": false,
+    "test_dataset_used": false
+}
