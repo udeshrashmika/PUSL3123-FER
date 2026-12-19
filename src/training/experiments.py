@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from typing import Callable
 
 from src.models.baseline_cnn import build_baseline_model
+from src.models.deeper_cnn import build_deeper_model
 
 
 @dataclass(frozen=True)
@@ -21,6 +22,12 @@ class Experiment:
 
 
 EXPERIMENTS = {
+
+    "deeper": Experiment(
+        name="deeper",
+        description="Six-layer CNN architecture",
+        model_builder=build_deeper_model,
+    ),
 
     "baseline": Experiment(
         name="baseline",
