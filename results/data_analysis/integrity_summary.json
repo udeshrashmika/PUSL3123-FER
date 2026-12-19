@@ -1,0 +1,20 @@
+{
+    "original_training_images": 28709,
+    "valid_training_images": 28709,
+    "invalid_images": 0,
+    "unique_file_hashes": 27473,
+    "unique_pixel_hashes": 27473,
+    "duplicate_file_groups": 1035,
+    "duplicate_pixel_groups": 1035,
+    "surplus_duplicate_images": 1236,
+    "conflicting_label_groups": 39,
+    "conflicting_label_exclusions": 107,
+    "same_label_duplicate_exclusions": 1168,
+    "eligible_development_images": 27434,
+    "original_imbalance_ratio": 16.548165137614678,
+    "eligible_imbalance_ratio": 18.693931398416886,
+    "representative_selection": "lexicographically_first",
+    "original_images_modified": false,
+    "test_dataset_used": false,
+    "dataset_split_performed": false
+}

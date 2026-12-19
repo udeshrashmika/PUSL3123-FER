@@ -1,0 +1,8 @@
+class_name,label,original_images,conflicting_label_exclusions,duplicate_exclusions,eligible_images
+angry,0,3995,23,139,3833
+disgust,1,436,4,53,379
+fear,2,4097,28,184,3885
+happy,3,7215,2,128,7085
+neutral,4,4965,8,90,4867
+sad,5,4830,18,96,4716
+surprise,6,3171,24,478,2669
