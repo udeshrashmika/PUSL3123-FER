@@ -1,0 +1,30 @@
+{
+    "model_name": "deeper",
+    "run_type": "full",
+    "epochs_completed": 40,
+    "best_epoch": 12,
+    "best_validation_macro_f1": 0.48440375357551757,
+    "best_epoch_metrics": {
+        "epoch": 12,
+        "learning_rate": 0.000826476783923441,
+        "train_loss": 0.3609039914666664,
+        "train_accuracy": 0.8695038046202215,
+        "train_macro_precision": 0.8710195640584567,
+        "train_macro_recall": 0.8644030029380464,
+        "train_macro_f1": 0.8675760505254356,
+        "train_weighted_f1": 0.8692855253752041,
+        "train_num_samples": 21947,
+        "validation_loss": 1.9903266850946508,
+        "validation_accuracy": 0.5379989065062876,
+        "validation_macro_precision": 0.5032736005300447,
+        "validation_macro_recall": 0.47508489817993654,
+        "validation_macro_f1": 0.48440375357551757,
+        "validation_weighted_f1": 0.5366209044245731,
+        "validation_num_samples": 5487,
+        "epoch_seconds": 25.998303600004874
+    },
+    "checkpoint_sha256": "bdd81d676cdfb22ad4fe79d485e06325af6b6fc2121f95b4cd1f4dda42220876",
+    "total_training_seconds": 1038.3897014000104,
+    "peak_gpu_memory_mib": 130.3046875,
+    "test_dataset_used": false
+}

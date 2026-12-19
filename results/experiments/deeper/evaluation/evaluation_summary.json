@@ -1,0 +1,32 @@
+{
+    "model_name": "deeper",
+    "run_type": "full",
+    "partition": "validation",
+    "selected_epoch": 12,
+    "num_samples": 5487,
+    "class_names": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+    ],
+    "metrics": {
+        "loss": 1.9903266850946508,
+        "accuracy": 0.5379989065062876,
+        "macro_precision": 0.5032736005300447,
+        "macro_recall": 0.47508489817993654,
+        "macro_f1": 0.48440375357551757,
+        "weighted_f1": 0.5366209044245731
+    },
+    "trainable_parameters": 877287,
+    "checkpoint_sha256": "bdd81d676cdfb22ad4fe79d485e06325af6b6fc2121f95b4cd1f4dda42220876",
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "test_dataset_used": false
+}
