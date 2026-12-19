@@ -1,0 +1,30 @@
+{
+    "model_name": "baseline",
+    "run_type": "full",
+    "epochs_completed": 40,
+    "best_epoch": 6,
+    "best_validation_macro_f1": 0.4559440655561513,
+    "best_epoch_metrics": {
+        "epoch": 6,
+        "learning_rate": 0.000962320368593087,
+        "train_loss": 0.8876427624439299,
+        "train_accuracy": 0.6732127397822025,
+        "train_macro_precision": 0.6722453932744805,
+        "train_macro_recall": 0.6346939440877154,
+        "train_macro_f1": 0.6490751539889761,
+        "train_weighted_f1": 0.6706104237625959,
+        "train_num_samples": 21947,
+        "validation_loss": 1.352654088558081,
+        "validation_accuracy": 0.515946783305996,
+        "validation_macro_precision": 0.4852375844631487,
+        "validation_macro_recall": 0.4460735050170746,
+        "validation_macro_f1": 0.4559440655561513,
+        "validation_weighted_f1": 0.5087701206788035,
+        "validation_num_samples": 5487,
+        "epoch_seconds": 12.741091599993524
+    },
+    "checkpoint_sha256": "54fc54f08d0665e2fc9275d99332c3d1a6ae61ef72c721a7cbaa432ba22f210a",
+    "total_training_seconds": 566.2978950999968,
+    "peak_gpu_memory_mib": 93.927734375,
+    "test_dataset_used": false
+}
