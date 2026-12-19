@@ -1,0 +1,103 @@
+{
+    "schema_version": 1,
+    "selected_model": "augmentation",
+    "selected_epoch": 31,
+    "selection_metric": "validation_macro_f1",
+    "selection_metric_value": 0.5798151756879916,
+    "tie_break": "earlier_model_in_declared_order",
+    "candidate_models": [
+        "baseline",
+        "deeper",
+        "dropout",
+        "augmentation",
+        "class_weighted",
+        "combined"
+    ],
+    "checkpoint_path": "checkpoints/augmentation/best_model.pth",
+    "checkpoint_sha256": "e73b50cb2d60cd00c1fa1b4ddea94624f6239e92cb8e7e8166a6f3ac942e7e18",
+    "trainable_parameters": 877287,
+    "class_names": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sad",
+        "surprise"
+    ],
+    "inference_preprocessing": {
+        "image_size": [
+            48,
+            48
+        ],
+        "input_channels": 1,
+        "colour_mode": "grayscale",
+        "interpolation": "bilinear",
+        "tensor_dtype": "float32",
+        "normalization_mean": [
+            0.5
+        ],
+        "normalization_std": [
+            0.5
+        ],
+        "normalized_range": [
+            -1.0,
+            1.0
+        ],
+        "data_augmentation": false
+    },
+    "training_augmentation": {
+        "strategy": "data_augmentation",
+        "training_only": true,
+        "image_size": [
+            48,
+            48
+        ],
+        "horizontal_flip_probability": 0.5,
+        "rotation_degrees": 10,
+        "translation": [
+            0.1,
+            0.1
+        ],
+        "scale_range": [
+            0.95,
+            1.05
+        ],
+        "brightness": 0.1,
+        "contrast": 0.1,
+        "interpolation": "bilinear",
+        "fill": 127,
+        "normalization_mean": [
+            0.5
+        ],
+        "normalization_std": [
+            0.5
+        ],
+        "validation_augmentation": false,
+        "test_augmentation": false
+    },
+    "class_weighting": null,
+    "validation_metrics": {
+        "loss": 1.0133408526373144,
+        "accuracy": 0.6269363951157281,
+        "macro_precision": 0.6163065527056847,
+        "macro_recall": 0.5656530809446014,
+        "macro_f1": 0.5798151756879916,
+        "weighted_f1": 0.6210413022808411
+    },
+    "training_samples": 21947,
+    "validation_samples": 5487,
+    "reserved_test_samples": 7178,
+    "manifest_sha256": {
+        "train_manifest.csv": "1bea86511f231bc55567ac6728595453cfa4f2a971e337c713bbaa4b47ecf4cf",
+        "validation_manifest.csv": "6aea969da91ccde1281c3fef91928736be75948988a86da184777fa08fd226d4",
+        "split_manifest.csv": "c81d07e90f9ea013425f72ba042256ad94a20ef3acdf0ac1b4d6ad2a3e19793c"
+    },
+    "comparison_summary_sha256": "c3220a81d6d21bcade8a964e57d479d82279cb00bf8c20a0c636f7d985b5c9ac",
+    "model_comparison_sha256": "a298e41f8e5232c465c73c36e85c76e3bb1e5938d721bf1e08b38618b75bbae7",
+    "training_config_sha256": "c5b0560db2f266e0ad276af5f20db8ad2ad316c6f32b7bc310f5f28f42bd87da",
+    "final_model_selected": true,
+    "selection_frozen": true,
+    "test_dataset_used_for_selection": false,
+    "statistical_significance_established": false
+}
