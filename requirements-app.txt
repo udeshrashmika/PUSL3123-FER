@@ -1,0 +1,30 @@
+# PUSL3123 - Facial Expression Recognition
+# Real-time application runtime dependencies
+#
+# Tested environment:
+# Windows 64-bit
+# Python 3.14.11
+# CPU inference
+#
+# Installation:
+# python -m pip install -r requirements-app.txt
+#
+# Application launch:
+# python -m src.application.main --fast --threads 2
+#
+# Model training dependencies are maintained separately
+# in requirements-training.txt.
+
+# PyTorch CPU wheels
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Neural network inference and preprocessing
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+
+# Webcam capture, face detection and GUI
+opencv-python==5.1.0.95
+
+# Numerical processing and image rendering
+numpy==2.5.5
+pillow==13.0.0
