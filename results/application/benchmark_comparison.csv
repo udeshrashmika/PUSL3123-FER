@@ -1,0 +1,6 @@
+run,frames,predictions,average_active_fps,detector_width_px,threads,camera_read_mean_ms,camera_read_p95_ms,yunet_mean_ms,yunet_p95_ms,cnn_when_used_mean_ms,cnn_when_used_p95_ms,dashboard_mean_ms,dashboard_p95_ms,show_events_mean_ms,show_events_p95_ms
+basic,1592,624,16.59,,,,,,,,,,,,
+premium_initial,189,189,6.99,,,,,,,,,,,,
+optimized,374,369,13.37,416,2,0.67,1.62,23.75,48.43,10.45,24.27,15.81,39.15,23.13,37.03
+pollKey_trial,436,436,11.06,416,2,0.5,0.66,29.81,43.82,12.48,22.91,20.02,40.54,26.2,37.09
+premium_final,862,862,13.41,416,2,0.6,1.01,24.74,45.59,11.22,27.84,11.65,34.29,25.2,40.0

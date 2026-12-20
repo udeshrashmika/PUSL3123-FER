@@ -1,0 +1,11 @@
+session,phase,planned_seconds,frames,detection_frames,detection_pct,background_false_positive_pct,background_rejection_pct,prediction_frames,longest_background_streak_frames
+initial_auto,face,20,399,399,100.0,,,,
+initial_auto,background,20,514,118,22.9572,22.9572,77.0428,,
+earlier_background,background,30,826,40,4.8426,4.8426,95.1574,,40
+opencv4_yunet,face,30,593,593,100.0,,,,
+opencv4_yunet,background,30,554,0,0.0,0.0,100.0,,0
+live_stabilization,background,10,200,200,100.0,100.0,0.0,,200
+final_live,face,20,381,381,100.0,,,,
+final_live,background,30,598,69,11.5385,11.5385,88.4615,69,69
+final_live,recovery,15,299,299,100.0,,,,
+independent_416,background,60,1194,0,0.0,0.0,100.0,,0

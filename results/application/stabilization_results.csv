@@ -1,0 +1,5 @@
+phase,comparable_transitions,raw_changes,stabilized_changes,raw_change_pct,stabilized_change_pct,relative_reduction_pct
+neutral,224,56,23,25.0,10.2679,58.9286
+happy,237,55,35,23.2068,14.7679,36.3636
+neutral_return,154,34,10,22.0779,6.4935,70.5882
+all,615,145,68,23.5772,11.0569,53.1034

@@ -1,0 +1,101 @@
+{
+  "project": "PUSL3123 FER2013",
+  "member": 4,
+  "branch": "feature/realtime-application",
+  "test_commit": "d9af869",
+  "dashboard_commit": "1617890",
+  "source": "Transcribed from Member 4 console logs. Timings are reported aggregates. Empty CSV fields indicate unavailable or inapplicable measurements.",
+  "environment": {
+    "os": "Windows AMD64",
+    "python": "3.14.11",
+    "torch": "2.16.0+cpu",
+    "opencv": "5.1.0",
+    "device": "CPU",
+    "camera": "Integrated Webcam / DirectShow"
+  },
+  "model": {
+    "name": "augmentation",
+    "epoch": 31,
+    "checkpoint_sha256": "e73b50cb2d60cd00c1fa1b4ddea94624f6239e92cb8e7e8166a6f3ac942e7e18"
+  },
+  "dashboard": {
+    "command": "python -m src.application.main --fast --threads 2",
+    "frames": 862,
+    "predictions": 862,
+    "average_active_fps": 13.41,
+    "target_fps": 15,
+    "target_met": false,
+    "relative_change_vs_initial_premium_pct": 91.85,
+    "camera_released": true,
+    "stage_ms": {
+      "camera_read": {
+        "mean": 0.6,
+        "p95": 1.01
+      },
+      "yunet": {
+        "mean": 24.74,
+        "p95": 45.59
+      },
+      "cnn_when_used": {
+        "mean": 11.22,
+        "p95": 27.84
+      },
+      "dashboard": {
+        "mean": 11.65,
+        "p95": 34.29
+      },
+      "show_events": {
+        "mean": 25.2,
+        "p95": 40.0
+      }
+    }
+  },
+  "diagnostics": {
+    "final_live": {
+      "frames": 1873,
+      "duration_s": 95.12,
+      "fps": 19.69,
+      "cnn_enabled": true,
+      "no_face_output_violations": 0,
+      "background_false_positive_frames": 69,
+      "background_frames": 598,
+      "background_target_met": false,
+      "read_failures": 0,
+      "camera_released": true
+    },
+    "independent_background": {
+      "frames": 1194,
+      "duration_s": 60.01,
+      "fps": 19.9,
+      "cnn_enabled": false,
+      "background_false_positive_frames": 0,
+      "background_target_met": true,
+      "camera_released": true
+    },
+    "background_target_max_pct": 2
+  },
+  "stabilization": {
+    "predictions": 618,
+    "transitions": 615,
+    "raw_changes": 145,
+    "stabilized_changes": 68,
+    "relative_change_reduction_pct": 53.1,
+    "raw_uncertain": 165,
+    "stabilized_uncertain": 173,
+    "raw_uncertain_pct": 26.7,
+    "stabilized_uncertain_pct": 27.99
+  },
+  "checks": {
+    "application_tests_passed": 12,
+    "dashboard_tests_passed": 8,
+    "combined_test_seconds": 8.115,
+    "fresh_environment_checks_passed": 19
+  },
+  "limitations": [
+    "Dashboard runs had different lengths and workloads. Differences are descriptive, with no controlled causal attribution. The 15 FPS and 2 percent thresholds are project engineering goals.",
+    "Diagnostic previews differ from the full dashboard. The independent background test used detection only. The earlier OpenCV 4 comparison used an isolated installation.",
+    "Detection counts use scheduled phases, not independently annotated frames. Consecutive frames are correlated. The source of background detections remains unresolved.",
+    "A no-face violation means a track remained visible after zero detections. This check cannot exclude false detections.",
+    "Fewer label switches do not establish improved accuracy. Live expression accuracy was not measured."
+  ]
+}
